@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Registrasi Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Form Registrasi Mahasiswa</h2>
+  <form>
+    <!-- Nama Mahasiswa dengan Auto Suggestion -->
+    <label for="nama">Nama Mahasiswa:</label>
+    <input type="text" id="nama" placeholder="Ketik nama...">
+    <div id="suggestions" class="suggestions"></div>
+
+    <!-- NIM -->
+    <label for="nim">NIM:</label>
+    <input type="text" id="nim" placeholder="Masukkan NIM">
+
+    <!-- Mata Kuliah -->
+    <label for="matkul">Mata Kuliah:</label>
+    <input type="text" id="matkul" placeholder="Masukkan Mata Kuliah">
+
+    <!-- Dosen -->
+    <label for="dosen">Dosen:</label>
+    <input type="text" id="dosen" placeholder="Masukkan Nama Dosen">
+
+    <!-- Dropdown Dinamis Kode Pos -->
+    <label for="provinsi">Provinsi:</label>
+    <select id="provinsi">
+      <option value="">-- Pilih Provinsi --</option>
+    </select>
+
+    <label for="kabupaten">Kabupaten/Kota:</label>
+    <select id="kabupaten" disabled>
+      <option value="">-- Pilih Kabupaten/Kota --</option>
+    </select>
+
+    <label for="kecamatan">Kecamatan:</label>
+    <select id="kecamatan" disabled>
+      <option value="">-- Pilih Kecamatan --</option>
+    </select>
+
+    <div class="output" id="output"></div>
+
+    <button type="submit">Daftar</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #3498db, #8e44ad);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container form */
+.form-container {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.5s ease;
+}
+
+/* Animasi lembut */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Judul */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* Label */
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Input dan Select */
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  margin-bottom: 18px;
+}
+
+/* Fokus */
+input:focus, select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 4px rgba(52, 152, 219, 0.4);
+  outline: none;
+}
+
+/* Suggestions box */
+.suggestions {
+  position: absolute;
+  border: 1px solid #ccc;
+  border-top: none;
+  max-height: 120px;
+  overflow-y: auto;
+  background: #fff;
+  width: calc(100% - 52px);
+  margin-top: -15px;
+  margin-left: 2px;
+  z-index: 100;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.suggestions div {
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.suggestions div:hover {
+  background: #f0f0f0;
+}
+
+/* Output Box */
+.output {
+  padding: 12px;
+  background: #f7faff;
+  border: 1px solid #d0e6ff;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  margin-top: -5px;
+  margin-bottom: 18px;
+}
+
+/* Tombol */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #3498db;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
